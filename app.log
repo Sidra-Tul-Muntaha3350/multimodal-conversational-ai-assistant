@@ -1,0 +1,9 @@
+2025-09-22 13:16:02,556 - speaking_assistant - INFO - Loading speech recognition models...
+2025-09-22 13:22:01,774 - speaking_assistant - ERROR - [ERROR] Whisper initialization error: argument of type 'NoneType' is not iterable
+2025-09-22 13:22:03,450 - speaking_assistant - INFO - [OK] PyTorch imported successfully
+2025-09-22 13:22:03,981 - speaking_assistant - INFO - [OK] gTTS imported successfully
+2025-09-22 13:22:03,993 - speaking_assistant - INFO - [OK] pydub imported successfully
+2025-09-22 13:22:04,009 - speaking_assistant - INFO - [OK] speech_recognition imported successfully
+2025-09-22 13:22:04,079 - speaking_assistant - INFO - Loading speech recognition models...
+2025-09-22 13:22:04,079 - speaking_assistant - WARNING - [WARN] Whisper not available
+2025-09-22 13:22:04,080 - speaking_assistant - INFO - [OK] SpeechRecognition initialized with optimized settings!
